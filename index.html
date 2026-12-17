@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Sức Sống</title>
+</head>
+<body>
+    <header>
+        <h1>Phòng Tập Gym Sức Sống</h1>
+        <p>Chào mừng bạn đến với phòng tập gym của chúng tôi! Hãy cùng nhau rèn luyện sức khỏe và thể lực.</p>
+    </header>
+
+    <main>
+        <h2>Giới Thiệu Các gói Tập</h2>
+        <label for="goi-tap">Gói Tập</label>
+        <select id="goi-tap" name="goi-tap">
+            <option value="goi-1">Gói 1: Tập cơ bản (1 tháng)</option>
+            <option value="goi-2">Gói 2: Tập nâng cao (3 tháng)</option>
+            <option value="goi-3">Gói 3: Tập chuyên sâu (12 tháng)</option>
+        </select>
+
+        <br><br>
+
+        <input type="radio" id="giam-can" name="chuc-nang" value="Giảm Cân" checked>
+        <label for="giam-can">Giảm Cân</label>
+
+        <input type="radio" id="tang-co" name="chuc-nang" value="Tăng Cơ">
+        <label for="tang-co">Tăng Cơ</label>
+
+        <input type="radio" id="giu-suc-khoe" name="chuc-nang" value="Giữ Sức Khỏe">
+        <label for="giu-suc-khoe">Giữ Sức Khỏe</label>
+
+        <input type="radio" id="tat-ca-muc-tieu" name="chuc-nang" value="Tất Cả Mục Tiêu">
+        <label for="tat-ca-muc-tieu">Tất Cả Mục Tiêu</label>
+
+        <p>Nhập ngày sinh để nhận ưu đãi:</p>
+        <p>
+            <label for="ngay-sinh">Ngày Sinh:</label>
+            <input type="date" id="ngay-sinh" name="ngay-sinh">
+        </p>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Gói tập</th>
+                    <th>Thời gian</th>
+                    <th>Huấn luyện viên</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Gói cơ bản</td>
+                    <td>7h30 - 9h30</td>
+                    <td>Chị Hoàn</td>
+                </tr>
+                <tr>
+                    <td>Gói nâng cao</td>
+                    <td>5h30 - 7h30</td>
+                    <td>Chị Kiên</td>
+                </tr>
+                <tr>
+                    <td>Gói VIP</td>
+                    <td>0h00 - 2h00</td>
+                    <td>Thầy Sang đẹp trai</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">Liên hệ: 0123456789</td>
+                </tr>   
+            </tfoot>
+        </table>
+
+        <p>Chọn gói tập phù hợp với nhu cầu của bạn để bắt đầu hành trình rèn luyện sức khỏe!</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 My Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>
